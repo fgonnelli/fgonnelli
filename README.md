@@ -29,3 +29,5 @@ Santa Fé (indústria, WMS, e-commerce e IA) · Pashal (modernização corporati
 ## Competências
 
 TOTVS Protheus · Sankhya · WMS · Microsoft 365 · Cloud · GLPI · Blip · ITIL · COBIT · LGPD
+ 
+[Portfólio executivo (PDF)](Portfolio_Executivo_Fabio_Gonnelli.pdf)
